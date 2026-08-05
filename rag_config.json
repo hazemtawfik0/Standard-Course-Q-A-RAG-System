@@ -1,0 +1,31 @@
+{
+  "embedding_model": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+  "primary_generation_model": "google/flan-t5-large",
+  "fallback_generation_model": "google/flan-t5-base",
+  "chunk_size_words": 120,
+  "chunk_overlap_words": 20,
+  "top_k": 3,
+  "minimum_retrieval_score": 0.3,
+  "maximum_csv_rows": 5000,
+  "csv_rows_per_record": 50,
+  "minimum_pdf_text_quality": 0.7,
+  "courses": [
+    "Computational Data Science",
+    "Database Systems",
+    "Python Programming"
+  ],
+  "course_indexes": {
+    "Computational Data Science": {
+      "index": "computational_data_science.faiss",
+      "map": "computational_data_science_map.json"
+    },
+    "Database Systems": {
+      "index": "database_systems.faiss",
+      "map": "database_systems_map.json"
+    },
+    "Python Programming": {
+      "index": "python_programming.faiss",
+      "map": "python_programming_map.json"
+    }
+  }
+}
